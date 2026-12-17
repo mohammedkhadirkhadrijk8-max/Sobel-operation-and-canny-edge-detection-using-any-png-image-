@@ -6,4 +6,4 @@ Compare gradient maps and detected contours on the same input image.
 
 ## Running the notebook
 
-Run the cells in order in a fresh Python runtime. Upload an image as `/content/1469933-car-967387_1920.png` or edit the input path. Inspect the output figure and the saved `edge_detection_result.png`.
+Run the cells in order in Colab. Each example generates a sample when its input is absent. To use your own image, upload `sample.png` to the working directory and rerun the notebook.
